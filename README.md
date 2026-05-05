@@ -39,12 +39,23 @@ A modern, GitHub-ready implementation of the tutorial *"Cryptocurrency Data Anal
 
 ## Analysis Covered
 
-1. **Bulk Download** - Fetch daily OHLCV data for 12 major cryptocurrencies and save as CSVs.
-2. **Combined DataFrame** - Merge closing prices into a single DataFrame for analysis.
-3. **Normalized Performance** - Visualize relative performance across all assets.
-4. **Correlation Matrix** - Seaborn heatmap of return correlations.
-5. **Scatter Plot** - Drill into the relationship between two correlated assets.
-6. **Linear Regression** - OLS regression with `statsmodels` to quantify the relationship, including line of best fit overlay.
+### 1. Bulk Download
+Fetch daily OHLCV data for 12 major cryptocurrencies and save as CSVs.
+
+### 2. Combined DataFrame
+Merge closing prices into a single DataFrame for analysis.
+
+### 3. Normalized Performance
+Visualize relative performance across all assets.
+![Normalized Performance](assets/normalized_performance.png)
+
+### 4. Correlation Matrix
+Seaborn heatmap of return correlations.
+![Correlation Matrix](assets/correlation_matrix.png)
+
+### 5. Scatter Plot & Linear Regression
+Drill into the relationship between two correlated assets (e.g., SOL vs ETH) using OLS regression.
+![Scatter Regression](assets/scatter_regression.png)
 
 ## Assets Analyzed
 
